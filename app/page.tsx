@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import { useState, useEffect } from 'react';
 
 
@@ -118,11 +119,35 @@ export default function PedidoDeNamoro() {
             <div className="mt-8 flex justify-center gap-4">
               <div className="bg-white/60 backdrop-blur rounded-2xl p-4 shadow-lg">
                 <div className="flex gap-2">
-                  <span className="text-4xl">📸</span>
-                  <span className="text-4xl">📸</span>
-                  <span className="text-4xl">📸</span>
+                  <div className="relative w-24 h-24 md:w-28 md:h-28 rounded-full overflow-hidden border-4 border-pink-300 shadow-lg">
+                    <Image
+                      alt="Foto 1"
+                      src="/WhatsApp Image 2026-03-22 at 09.10.30.jpeg"
+                      fill
+                      className="object-cover"
+                      unoptimized
+                    />
+                  </div>
+                  <div className="relative w-24 h-24 md:w-28 md:h-28 rounded-full overflow-hidden border-4 border-pink-300 shadow-lg">
+                    <Image
+                      alt="Foto 2"
+                      src="/WhatsApp Image 2026-03-22 at 09.12.12.jpeg"
+                      fill
+                      className="object-cover"
+                      unoptimized
+                    />
+                  </div>
+                  <div className="relative w-24 h-24 md:w-28 md:h-28 rounded-full overflow-hidden border-4 border-pink-300 shadow-lg">
+                    <Image
+                      alt="Foto 3"
+                      src="/WhatsApp Image 2026-03-22 at 09.13.12.jpeg"
+                      fill
+                      className="object-cover"
+                      unoptimized
+                    />
+                  </div>
                 </div>
-                <p className="text-sm text-gray-500 mt-2">Fotos do Matheus e da Roberta</p>
+                <p className="text-sm text-gray-500 mt-3 text-center font-medium">Nossos momentos 💕</p>
               </div>
             </div>
           </div>
